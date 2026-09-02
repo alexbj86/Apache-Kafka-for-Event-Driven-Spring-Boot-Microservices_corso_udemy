@@ -87,11 +87,6 @@ public class KafkaConfig {
 	}
 
 	@Bean
-	KafkaTemplate<String, Object> kafkaTemplate() {
-		return new KafkaTemplate<String, Object>(producerFactory());
-	}
-
-	@Bean
 	NewTopic createWithdrawTopic() {
 		return TopicBuilder.name(withdrawTopicName).partitions(3).replicas(3).build();
 	}
